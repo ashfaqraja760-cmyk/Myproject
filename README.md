@@ -10,7 +10,7 @@ Click the **Open In Colab** badge above, or open:
 
 `https://colab.research.google.com/github/ashfaqraja760-cmyk/Myproject/blob/main/project_2026.ipynb`
 
-The notebook automatically loads the datasets from this repository's `data/` folder via GitHub raw URLs (with Google Sheets / Our World in Data fallbacks), so **no manual file upload is needed in Colab**.
+The notebook automatically loads `student_dropout_risk_2026.csv` and `gdp_per_capita.csv` from this repository via GitHub raw URLs (with Google Sheets / Our World in Data fallbacks), so **no manual file upload is needed in Colab**.
 
 ## Run Locally in Jupyter Notebook
 
@@ -23,7 +23,7 @@ jupyter notebook project_2026.ipynb
 
 ## Included Files
 
-- `project_2026.ipynb` — Complete executed Jupyter Notebook (Exercises 1–9)
+- `project_2026.ipynb` — Complete Jupyter Notebook (Exercises 1–9)
 - `requirements.txt` — Minimal Python dependencies (`pandas`, `numpy`, `notebook`, `ipykernel`)
-- `data/student_dropout_risk_2026.csv` — 100,000 student records
-- `data/gdp_per_capita.csv` — Our World in Data / World Bank GDP per capita dataset
+- `student_dropout_risk_2026.csv` — 100,000 student records
+- `gdp_per_capita.csv` — Our World in Data / World Bank GDP per capita dataset
